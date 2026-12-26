@@ -19,14 +19,13 @@ A collection of synthesizable Verilog RTL designs and testbenches covering commu
 | **CORDIC Engine** | `cordic/` | Iterative and pipelined CORDIC architectures with testbenches |
 | **3×3 Image Filter** | `image_filter/` | Gaussian/Sobel 3×3 image filter pipeline with Python image helper (`make_img.py`) |
 
-### Memory & Digital Logic
+### Memory & Buffering
 | Module | Folder | Description |
 | :--- | :--- | :--- |
 | **FIFOs** | `fifo/` | Synchronous and asynchronous FIFO designs |
-| **Ring Counter** | `ring_counter/` | Ring counter module and testbench |
 
 ## Simulation & Verification
-Simulated using **Icarus Verilog** (`iverilog`) / **Verilator** and **GTKWave**.
+Simulated using **Icarus Verilog** (`iverilog`) and **GTKWave**.
 
 For the `image_filter` project, generate the PGM input before running the testbench:
 ```bash
