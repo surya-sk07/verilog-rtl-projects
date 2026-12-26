@@ -1,0 +1,17 @@
+# Simulation waveforms and compiled outputs
+sim
+sim.exe
+*.vcd
+*.fst
+*.vvp
+*.out
+obj_dir/
+
+# Local scripts and IDE / Windows files
+run_verilog.bat
+.vscode/
+Thumbs.db
+
+# Generated image filter files
+image_filter/input.pgm
+image_filter/output.pgm
