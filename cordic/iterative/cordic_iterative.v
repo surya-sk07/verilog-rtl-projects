@@ -76,16 +76,9 @@ module cordic_iterative (
                 end
             end
             else begin
-                if (dir_pos) begin
-                    x <= x_next;
-                    y <= y_next;
-                    z <= z_next;
-                end
-                else begin
-                    x <= x_next;
-                    y <= y_next;
-                    z <= z_next;
-                end
+                x <= x_next;
+                y <= y_next;
+                z <= z_next;
 
                 if (i == 4'd13) begin
                     x_out <= x_next;
